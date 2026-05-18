@@ -99,14 +99,16 @@ export default function HeroSection() {
           You are joyfully invited to the wedding celebration of
         </motion.span>
         
-        <motion.h2 
+        <motion.div 
           initial={{ opacity: 0, scale: 0.95, filter: 'blur(10px)' }}
           animate={{ opacity: 1, scale: 1, filter: 'blur(0px)' }}
           transition={{ duration: 2.5, delay: 2.2, ease: "easeOut" }}
-          className="font-serif text-6xl md:text-8xl font-medium tracking-tighter mb-6 leading-none text-gray-900 drop-shadow-xl"
+          className="flex items-center justify-center w-full font-serif text-6xl md:text-8xl font-medium tracking-tighter mb-6 leading-none text-gray-900 drop-shadow-xl"
         >
-          Bry <span className="text-4xl md:text-6xl align-middle mx-3 md:mx-6 opacity-60">&</span> Eissa
-        </motion.h2>
+          <span className="flex-1 text-right pr-3 md:pr-6">Bry</span>
+          <span className="text-4xl md:text-6xl opacity-60 flex-none">&</span>
+          <span className="flex-1 text-left pl-3 md:pl-6">Eissa</span>
+        </motion.div>
 
         <motion.div
           initial={{ opacity: 0, filter: 'blur(5px)' }}

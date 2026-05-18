@@ -1,4 +1,5 @@
 import { motion } from 'motion/react';
+import { Volume2 } from 'lucide-react';
 
 interface IntroScreenProps {
   onEnter: () => void;
@@ -34,22 +35,31 @@ export default function IntroScreen({ onEnter }: IntroScreenProps) {
           A love story worth celebrating
         </motion.p>
         
-        <motion.h1 
+        <motion.div 
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 2, delay: 1 }}
-          className="font-serif text-6xl md:text-8xl font-light tracking-tighter mb-16 text-balance leading-none"
+          className="flex items-center justify-center w-full font-serif text-6xl md:text-8xl font-light tracking-tighter mb-16 leading-none"
         >
-          Bry <span className="text-4xl align-middle mx-4 opacity-40">&</span> Eissa
-        </motion.h1>
+          <span className="flex-1 text-right pr-4">Bry</span>
+          <span className="text-4xl opacity-40 flex-none">&</span>
+          <span className="flex-1 text-left pl-4">Eissa</span>
+        </motion.div>
 
         <motion.div
           initial={{ opacity: 0 }}
-          animate={{ opacity: 0.5 }}
-          transition={{ duration: 1.5, delay: 3, repeat: Infinity, repeatType: "reverse" }}
-          className="mt-8 text-[9px] uppercase tracking-[0.4em] font-sans animate-pulse"
+          animate={{ opacity: 0.7 }}
+          transition={{ duration: 1.5, delay: 3 }}
+          className="mt-8 flex flex-col items-center gap-6"
         >
-          Tap anywhere to continue
+          <div className="flex items-center gap-2 text-[8px] md:text-[9px] uppercase tracking-[0.3em] font-sans opacity-80 gold-text">
+            <Volume2 size={12} />
+            <span>Sound on for full experience</span>
+          </div>
+          
+          <div className="text-[9px] uppercase tracking-[0.4em] font-sans animate-pulse border-b border-black/20 pb-1 mt-4">
+            Tap anywhere to enter
+          </div>
         </motion.div>
       </div>
     </motion.div>
