@@ -55,7 +55,7 @@ function StaticGalleryImage({ img, index }: { img: any, index: number }) {
 
 export default function Gallery() {
   return (
-    <section id="gallery" className="py-24 overflow-hidden">
+    <section id="gallery" className="py-24 overflow-hidden bg-white">
       <motion.div
         initial={{ opacity: 0 }}
         whileInView={{ opacity: 1 }}
@@ -92,7 +92,7 @@ export default function Gallery() {
         </div>
 
         <div className="max-w-7xl mx-auto px-4 md:px-8 mt-12 md:mt-24">
-          <div className="columns-1 sm:columns-2 lg:columns-3 gap-4 md:gap-8 space-y-4 md:space-y-8">
+          <div className="columns-2 sm:columns-3 lg:columns-4 gap-3 md:gap-8 space-y-3 md:space-y-8">
             {imagesRow2.map((img, i) => (
               <StaticGalleryImage key={`row2-${i}`} img={img} index={i} />
             ))}

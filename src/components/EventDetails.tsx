@@ -22,7 +22,7 @@ export default function EventDetails() {
   const lineHeight = useTransform(scrollYProgress, [0, 1], ["0%", "100%"]);
 
   return (
-    <section id="details" className="pt-32 pb-24 md:pb-32 px-4 md:px-6 relative overflow-hidden bg-[var(--color-base-bg)]">
+    <section id="details" className="pt-32 pb-24 md:pb-32 px-4 md:px-6 relative overflow-hidden bg-white">
       <div className="max-w-5xl mx-auto relative">
         <motion.div
           initial={{ opacity: 0, y: 20 }}

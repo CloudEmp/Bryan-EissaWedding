@@ -53,7 +53,7 @@ function Countdown() {
 
 export default function RSVPSection() {
   return (
-    <section id="rsvp" className="py-32 px-6 border-t border-black/5 relative">
+    <section id="rsvp" className="py-32 px-6 border-t border-black/5 relative bg-white">
       <div className="max-w-2xl mx-auto text-center relative z-10">
         <motion.div
           initial={{ opacity: 0, scale: 0.95 }}

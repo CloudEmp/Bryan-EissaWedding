@@ -12,7 +12,7 @@ export default function VideoSection() {
   const y = useTransform(scrollYProgress, [0, 1], ["-10%", "10%"]);
 
   return (
-    <section ref={containerRef} className="pt-12 pb-24 md:pt-16 md:pb-32 relative overflow-hidden bg-[var(--color-base-bg)]">
+    <section ref={containerRef} className="pt-12 pb-24 md:pt-16 md:pb-32 relative overflow-hidden">
       <div className="max-w-6xl mx-auto px-4 md:px-8">
         <motion.div
           initial={{ opacity: 0, y: 50, rotate: 0 }}
