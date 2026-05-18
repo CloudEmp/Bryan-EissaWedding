@@ -1,0 +1,8 @@
+{
+  "name": "Bryan & Eissa Wedding",
+  "description": "A cinematic wedding invitation experience for Bryan & Eissa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
