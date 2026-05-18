@@ -8,7 +8,7 @@ function ThreadAnimation() {
       className="absolute inset-0 z-20 flex items-center justify-center pointer-events-none"
       initial={{ opacity: 1 }}
       animate={{ opacity: 0 }}
-      transition={{ duration: 2, delay: 6.5, ease: "easeInOut" }}
+      transition={{ duration: 1.5, delay: 2.5, ease: "easeInOut" }}
     >
       <svg viewBox="0 0 1000 200" className="w-full max-w-6xl h-auto absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 scale-150 md:scale-100">
         <defs>
@@ -34,8 +34,8 @@ function ThreadAnimation() {
           initial={{ pathLength: 0, opacity: 0 }}
           animate={{ pathLength: 1, opacity: 0.9 }}
           transition={{
-            pathLength: { duration: 4.5, delay: 1.5, ease: [0.43, 0.13, 0.23, 0.96] },
-            opacity: { duration: 1, delay: 1.5 }
+            pathLength: { duration: 3.5, delay: 0.5, ease: [0.43, 0.13, 0.23, 0.96] },
+            opacity: { duration: 1, delay: 0.5 }
           }}
         />
         <motion.path
@@ -47,8 +47,8 @@ function ThreadAnimation() {
           initial={{ pathLength: 0, opacity: 0 }}
           animate={{ pathLength: 1, opacity: 1 }}
           transition={{
-            pathLength: { duration: 4.5, delay: 1.5, ease: [0.43, 0.13, 0.23, 0.96] },
-            opacity: { duration: 1, delay: 1.5 }
+            pathLength: { duration: 3.5, delay: 0.5, ease: [0.43, 0.13, 0.23, 0.96] },
+            opacity: { duration: 1, delay: 0.5 }
           }}
         />
       </svg>
@@ -93,7 +93,7 @@ export default function HeroSection() {
         <motion.span 
           initial={{ opacity: 0, y: 20, filter: 'blur(5px)' }}
           animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
-          transition={{ duration: 1.2, delay: 6.0, ease: "easeOut" }}
+          transition={{ duration: 1.2, delay: 1.5, ease: "easeOut" }}
           className="text-[10px] md:text-[11px] uppercase tracking-[0.4em] mb-6 block gold-text font-bold drop-shadow-md"
         >
           You are joyfully invited to the wedding celebration of
@@ -102,7 +102,7 @@ export default function HeroSection() {
         <motion.h2 
           initial={{ opacity: 0, scale: 0.95, filter: 'blur(10px)' }}
           animate={{ opacity: 1, scale: 1, filter: 'blur(0px)' }}
-          transition={{ duration: 2.5, delay: 6.8, ease: "easeOut" }}
+          transition={{ duration: 2.5, delay: 2.2, ease: "easeOut" }}
           className="font-serif text-6xl md:text-8xl font-medium tracking-tighter mb-6 leading-none text-gray-900 drop-shadow-xl"
         >
           Bryan <span className="text-4xl md:text-6xl align-middle mx-3 md:mx-6 opacity-60">&</span> Eissa
@@ -111,7 +111,7 @@ export default function HeroSection() {
         <motion.div
           initial={{ opacity: 0, filter: 'blur(5px)' }}
           animate={{ opacity: 1, filter: 'blur(0px)' }}
-          transition={{ duration: 1.5, delay: 7.5 }}
+          transition={{ duration: 1.5, delay: 3.0 }}
           className="flex flex-col items-center mb-12 drop-shadow-md text-gray-900"
         >
           <div className="h-[2px] w-16 bg-gray-900/60 mb-6 drop-shadow-lg" />
@@ -123,7 +123,7 @@ export default function HeroSection() {
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1.5, delay: 8.2 }}
+          transition={{ duration: 1.5, delay: 3.8 }}
           className="max-w-md mx-auto mt-4 drop-shadow-md text-gray-900"
         >
           <p className="font-serif text-xl md:text-2xl font-medium italic opacity-90 leading-relaxed mb-4">
