@@ -105,7 +105,7 @@ export default function HeroSection() {
           transition={{ duration: 2.5, delay: 2.2, ease: "easeOut" }}
           className="font-serif text-6xl md:text-8xl font-medium tracking-tighter mb-6 leading-none text-gray-900 drop-shadow-xl"
         >
-          Bryan <span className="text-4xl md:text-6xl align-middle mx-3 md:mx-6 opacity-60">&</span> Eissa
+          Bry <span className="text-4xl md:text-6xl align-middle mx-3 md:mx-6 opacity-60">&</span> Eissa
         </motion.h2>
 
         <motion.div

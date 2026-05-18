@@ -29,7 +29,7 @@ export default function FinalMessage() {
         <div className="mx-auto h-[1px] w-12 bg-black/30 mb-8" />
         
         <p className="font-serif text-2xl font-light tracking-wide">
-          Bryan & Eissa
+          Bry & Eissa
         </p>
       </motion.div>
 

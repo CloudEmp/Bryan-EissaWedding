@@ -40,7 +40,7 @@ export default function IntroScreen({ onEnter }: IntroScreenProps) {
           transition={{ duration: 2, delay: 1 }}
           className="font-serif text-6xl md:text-8xl font-light tracking-tighter mb-16 text-balance leading-none"
         >
-          Bryan <span className="text-4xl align-middle mx-4 opacity-40">&</span> Eissa
+          Bry <span className="text-4xl align-middle mx-4 opacity-40">&</span> Eissa
         </motion.h1>
 
         <motion.div
